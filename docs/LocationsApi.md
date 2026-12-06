@@ -9,7 +9,7 @@ Method | HTTP request | Description
 
 
 # **get_location**
-> Location get_location(location_id)
+> LocationDetail get_location(location_id)
 
 Get the details of a location
 
@@ -50,7 +50,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**Location**](Location.md)
+[**LocationDetail**](LocationDetail.md)
 
 ### Authorization
 
